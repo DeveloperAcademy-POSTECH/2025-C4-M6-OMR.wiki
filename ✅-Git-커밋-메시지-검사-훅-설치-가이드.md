@@ -93,7 +93,7 @@ git commit --allow-empty -m "Docs. readme 정리 완료\n\nWhy:\n- 오래된 구
 2. 아래 스크립트 실행:
 
    ```sh
-   bash setup-githooks.sh
+   bash Scripts/setup-githooks.sh
    ```
 
    성공 메시지가 아래처럼 출력되어야 합니다:
